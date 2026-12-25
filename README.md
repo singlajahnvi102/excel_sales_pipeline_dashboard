@@ -20,6 +20,15 @@ The AI guided me and explained steps when I was stuck. I did the work in Excel m
 2. **Answered 10 questions.** I used pivot tables, XLOOKUP and formulas. Each question has its own sheet (Q1 to Q10) with a finding and an action.
 3. **Built a dashboard.** It has 7 KPI cards, 8 charts and 3 slicers (region, product, quarter).
 
+The client's problem, and my answer
+
+Alex's leadership team felt sales were "fine", but they could not prove it. He had three worries. This table shows what I found for each one.
+
+Alex's worry	What the data says
+1. "We don't know why we lose deals. Is it price or product?"	Not price: won deals closed at 99.82% of list price. Not product: win rates are close for all products (60.00% to 64.84%). Deals that close fast are lost more often: 53.5% won in 7 days, against 68.6% after 60 days.
+2. "We have no fair way to compare agents, managers and regions."	Regions are close on win rate (62.56% to 63.94%), so the gap in revenue comes from deal volume, not skill. One agent, Darcel Schlecht, brings 11.53% of all won revenue (349 deals), which is a risk worth watching.
+3. "What revenue can we expect from the open deals?"	About 2.46M (cautious) to 3.14M (optimistic) from the 2,089 open deals.
+
 ## Key findings and what I recommend
 
 **1. We win 63 out of every 100 closed deals.**
